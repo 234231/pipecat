@@ -1,0 +1,17 @@
+[project]
+name = "my_project"
+version = "0.1.0"
+description = "A simple Python project"
+
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.116.2",
+    "moshi>=0.2.11",
+    "pipecat-ai[cartesia,deepgram,local-smart-turn-v3,openai,openrouter,runner,silero,webrtc,websocket]>=0.0.85",
+    "pipecatcloud>=0.2.4",
+    "requests>=2.0.0",
+    "soundfile>=0.13.1",
+    "sphn<0.2",
+    "torch>=2.7.1",
+    "transformers>=4.53.3",
+]
